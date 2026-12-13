@@ -1,6 +1,6 @@
 # Privacy Policy for Observa
 
-Last updated: June 26, 2026
+Last updated: December 13, 2026
 
 ## Introduction
 
@@ -9,6 +9,8 @@ Observa is an offline-first Android application designed to support field observ
 ## Information We Collect
 
 Observa may collect observation titles, descriptions, research notes, custom research fields, photos, GPS coordinates, date and time, and device-generated metadata.
+
+If users create an account or sign in, Observa receives the name, email address, and profile photo of the account used, including a Google account when Google sign-in is used.
 
 ## Permissions
 
@@ -22,13 +24,23 @@ Observa is designed as an offline-first application. Observation data is primari
 
 If synchronization is enabled, observation metadata may be synchronized using Firebase services. Observation photographs may be uploaded to Cloudinary for cloud storage and retrieval.
 
+## Crash Reporting
+
+Observa uses Firebase Crashlytics, provided by Google, to receive crash reports. A crash report may include the device model, operating system version, application version, an installation identifier, and technical details about the error. Observa does not add observation content to crash reports.
+
+## Maps and Place Data
+
+Maps in Observa use map tiles from OpenStreetMap servers. When a map is displayed, the device requests the tiles for the visible area, so the tile server receives the device's IP address and the map area being viewed. Downloaded tiles are cached on the device.
+
+When users import points of interest, Observa sends the selected coordinates and search radius to public Overpass API servers that provide OpenStreetMap data. No account information or observation content is sent to these servers.
+
 ## Exported Data
 
 Users may export observation records into supported formats such as PDF, CSV, spreadsheets, GeoJSON, KML, and other research data packages.
 
 ## Data Sharing
 
-Observa does not sell user information. Data is shared only when users intentionally synchronize, export, or distribute observation records.
+Observa does not sell user information. Data is shared only when users intentionally synchronize, export, or distribute observation records, and with the service providers described above to operate sign-in, synchronization, crash reporting, and maps.
 
 ## Data Security
 
